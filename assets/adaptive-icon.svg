@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Transparent background - Android provides the background -->
+  
+  <!-- Icon background circle -->
+  <circle cx="512" cy="512" r="220" fill="rgba(212, 160, 77, 0.2)"/>
+  
+  <!-- Wine glass icon -->
+  <g transform="translate(512, 512)" fill="#D4A04D">
+    <!-- Glass bowl -->
+    <path d="M-85,-120 L-72,48 Q-72,96 0,96 Q72,96 72,48 L85,-120 Z" fill="none" stroke="#D4A04D" stroke-width="14"/>
+    <!-- Wine liquid -->
+    <path d="M-66,-24 L-60,42 Q-60,78 0,78 Q60,78 60,42 L66,-24 Q0,0 -66,-24 Z" fill="#D4A04D" opacity="0.6"/>
+    <!-- Stem -->
+    <rect x="-10" y="96" width="20" height="72" fill="#D4A04D"/>
+    <!-- Base -->
+    <ellipse cx="0" cy="174" rx="60" ry="14" fill="#D4A04D"/>
+  </g>
+</svg>
